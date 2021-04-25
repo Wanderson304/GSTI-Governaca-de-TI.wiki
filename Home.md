@@ -1,1 +1,2 @@
-Welcome to the GSTI-Governaca-de-TI wiki!
+
+Esse canal trata da Governança e Gestão financeira da TI 
