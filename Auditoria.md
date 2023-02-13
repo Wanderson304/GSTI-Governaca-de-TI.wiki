@@ -1,6 +1,8 @@
 
 **Auditoria**
 
+[Auditoria de TI treinamento](https://academiadeforensedigital.com.br/treinamentos/auditoria-de-t-i-na-pratica/) <br>
+
 **Artigos**
 
 1 - [Auditoria de TI em uma  empresa](http://www.cloverit.com.br/auditoria-de-ti-empresa/) <br>
