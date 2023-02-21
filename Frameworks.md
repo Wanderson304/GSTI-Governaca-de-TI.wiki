@@ -10,5 +10,5 @@
 
 **Relacionamento**
 
-[]() <br>
-[]() <br>
+[1.4 Framework COBIT](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/1.4-Framework-COBIT) <br>
+[1.4 Framework  The Risk IT  ISACA](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/1.4-The-Risk-IT-Framework-ISACA/_edit) <br>
