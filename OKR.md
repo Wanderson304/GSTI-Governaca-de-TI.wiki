@@ -9,6 +9,7 @@
 [Curso Gratuito: OKR Fast Track](https://www.youtube.com/watch?v=rwrWIFgnOMA) <br>
 [CURSO GRATUITO ](https://www.youtube.com/watch?v=VbwD5LTuwJg&list=PLy7hSu87HiAWKr1e6C4qjB8ijB8pmLjd8) <br>
 [OKR Vs Metas Tradicionais](https://www.youtube.com/watch?v=FoZVRxnMXbM&list=PL7aox4hhtLhGEsyD4IrinDvxapfsEoL2h) <br>
+[OKR: direcionando seu negócio para resultados](https://cursos.alura.com.br/course/okr-direcionando-negocio-resultados) <br>
 
 **Outros**
 
