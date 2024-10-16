@@ -10,4 +10,4 @@
 3 - [Auditoria de TI: tudo o que você precisa saber sobre o assunto!](https://gaea.com.br/auditoria-de-ti-tudo-o-que-voce-precisa-saber-sobre-o-assunto/#:~:text=Portanto%2C%20uma%20auditoria%20de%20TI,assim%20como%20dos%20softwares%20desenvolvidos.)<br>
 4 - [Auditoria de TI: entenda quais são as principais e seus objetivos](https://www.sunsoftware.com.br/auditoria-de-ti/)<br>
 
-Associado a [Gestão de Risco da Informação](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Risco-da-Informa%C3%A7%C3%A3o/_edit) <br>
+Associado a [Gestão de Risco da Informação](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Risco-da-Informa%C3%A7%C3%A3o) <br>
