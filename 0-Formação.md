@@ -15,6 +15,13 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 
 [Anotações das aulas]() <br>
 
+**Formação**
+
+[Pós em controles Internos]() <br>
+[Pós em Gestão de Riscos e Compliance]() <br>
+[Pós em Auditoria Interna]() <br>
+
+
 **Outros**
 
 [????]() <br>
