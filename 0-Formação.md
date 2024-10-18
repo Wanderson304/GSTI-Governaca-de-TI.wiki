@@ -17,8 +17,8 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 
 **Formação**
 
-[Pós em controles Internos]() <br>
-[Pós em Gestão de Riscos e Compliance]() <br>
+[Pós em Compliance](https://faculdadefocus.com.br/curso/pos-graduacao-em-compliance) <br>
+[MBA em Compliance e Gestão de Riscos](https://cenes.com.br/curso/mba-em-compliance-e-gestao-de-riscos?gad_source=1&gclid=CjwKCAjw68K4BhAuEiwAylp3kkWtlrT_Q1M1IwqYQIjzPiukqYtjRKPpjBzfYinqAuHfZCqIGdcqKRoC2ZsQAvD_BwE) <br>
 [Pós em Auditoria Interna]() <br>
 
 
