@@ -20,15 +20,15 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 
 [MBA em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira) <br>
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
-
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
-[Pós-graduação em Compliance e Gestão de Riscos](https://www.posanhanguera.com.br/compliance-e-gestao-de-riscos-anhanguera-educacao-a-distancia/p) <br>
 
-[Pós-Graduação em Auditoria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/04-%E2%80%90-P%C3%B3s-Gradua%C3%A7%C3%A3o) <br>
+[Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
+[Pós em Compliance e Gestão de Riscos](https://www.posanhanguera.com.br/compliance-e-gestao-de-riscos-anhanguera-ead-6-meses/p?gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YMtTs0XZ3nggN1V0YgrB6Z7SfLrQMqQ5I9h5w_KOwo9dGh11TXIuIBoChKgQAvD_BwE) <br>
+[Pós em Auditoria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/04-%E2%80%90-P%C3%B3s-Gradua%C3%A7%C3%A3o) <br>
+
 [MBA em Auditoria interna e compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
-
 [MBA em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
-[Pós-graduação em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
+[Pós em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
 
 **Outros**
 
