@@ -21,7 +21,6 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 **Foco:** [[se tornar especialista SOX]]
 
-[MBA em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira) <br>
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
