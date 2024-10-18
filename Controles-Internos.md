@@ -1,6 +1,7 @@
 **Controles Internos**
 
 Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COSO) <br>
+Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki) <br>
 
 [Curso Controle Interno](https://www.youtube.com/watch?v=baBUIse3r1w) <br>
 [Plano Anual de Controle Interno](https://www.youtube.com/watch?v=GejN5v5oi1c) <br>
