@@ -26,7 +26,7 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
 [Pós em Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/empresarial/curso/compliance-e-gestao-de-riscos) <br>
-[MBA Em Auditoria, Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/mba-executivo/curso/mba-em-auditoria-compliance-e-gestao-de-riscos) <br>
+[MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
 
 [MBA em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
 [Pós em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
