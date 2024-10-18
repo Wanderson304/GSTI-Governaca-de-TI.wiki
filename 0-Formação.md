@@ -34,7 +34,7 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 **CERTIFICAÇÕES**
 
 [CIA (Certified Internal Auditor)](https://iiabrasil.org.br/certificacoesequalificacoes/cia) | Para Vcê <br>
-[ISO 31000:2018](https://iso31000.net/certificacao/) <br>
+[ISO 31000:2018](https://iso31000.net/certificacao/) | Para Vcê <br>
 
 [SOX](https://www.linkedin.com/pulse/certifica%C3%A7%C3%A3o-sox-e-sua-import%C3%A2ncia-para-empresas-de-capital-aberto-pxkpf/) <br>
 [COSO](https://docnix.com.br/normas/coso/#:~:text=Certificado%20COSO%20de%20ERM,que%20fornecem%20supervis%C3%A3o%20de%20ERM.) | Para Empresa <br>
