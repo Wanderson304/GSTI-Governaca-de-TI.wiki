@@ -20,7 +20,7 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 
 [MBA em Compliance e Gestão de Riscos](https://cenes.com.br/curso/mba-em-compliance-e-gestao-de-riscos?gad_source=1&gclid=CjwKCAjw68K4BhAuEiwAylp3kkWtlrT_Q1M1IwqYQIjzPiukqYtjRKPpjBzfYinqAuHfZCqIGdcqKRoC2ZsQAvD_BwE) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
-[Pós-Graduação EAD em Auditoria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/04-%E2%80%90-P%C3%B3s-Gradua%C3%A7%C3%A3o) <br>
+[Pós-Graduação em Auditoria](https://github.com/Wanderson304/Gest-o-Financeira/wiki/04-%E2%80%90-P%C3%B3s-Gradua%C3%A7%C3%A3o) <br>
 
 [MBA em Auditoria interna e compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
 [MBA em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
