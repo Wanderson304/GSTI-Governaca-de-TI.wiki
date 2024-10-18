@@ -25,7 +25,7 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
-[Pós em Compliance e Gestão de Riscos](https://www.posanhanguera.com.br/compliance-e-gestao-de-riscos-anhanguera-ead-6-meses/p?gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YMtTs0XZ3nggN1V0YgrB6Z7SfLrQMqQ5I9h5w_KOwo9dGh11TXIuIBoChKgQAvD_BwE) <br>
+[Pós em Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/empresarial/curso/compliance-e-gestao-de-riscos) <br>
 [MBA em Auditoria interna e compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
 
 [MBA em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
