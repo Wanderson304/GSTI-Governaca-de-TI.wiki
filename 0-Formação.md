@@ -18,6 +18,8 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 
 **Formação**
 
+**Foco:** se tornar especialista SOX
+
 [MBA em Gestão Financeira](https://faculdadefocus.com.br/curso/mba-em-gestao-financeira) <br>
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
