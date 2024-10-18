@@ -2,6 +2,7 @@
 
 Associado a [GSTI Gestao da Tecnologia da Informacao](https://github.com/Wanderson304/GSTI-Gestao-da-Tecnologia-da-Informacao/wiki/1.0-Forma%C3%A7%C3%A3o-ITIL-V3) <br>
 Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-Gestao-finaceira-de-TI) <br>
+Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 0 - [Governança de TI](https://cursos.alura.com.br/formacao-governanca-ti) - [Parei aqui](https://cursos.alura.com.br/course/governanca-ti-modelo-gestao-arquitetura-inovacao/task/127614) <br>
 
