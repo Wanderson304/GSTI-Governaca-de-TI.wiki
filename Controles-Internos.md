@@ -8,3 +8,4 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 1 ](https://www.youtube.com/watch?v=x2n7B-b4wxA&t=1980s) <br>
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 2 ](https://www.youtube.com/watch?v=x-C4467cBSM) <br>
 [Módulo 8 - Gestão de Riscos, Controles Internos e Compliance Público - aula 3](https://www.youtube.com/watch?v=9Eb9sIi-hDI) <br>
+[Gestão integrada de controles internos (curso completo)](https://www.udemy.com/course/gestao-integrada-de-controles-internos-curso-completo/?couponCode=2021PM25) <br>
