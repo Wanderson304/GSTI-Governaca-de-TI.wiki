@@ -22,6 +22,7 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 **Foco:** [[se tornar especialista SOX]]
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
+[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
 [Pós em Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/empresarial/curso/compliance-e-gestao-de-riscos) - [[Comprando essa a de baixo á gratuíta]]<br>
