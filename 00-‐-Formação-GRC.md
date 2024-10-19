@@ -1,7 +1,45 @@
-**Controle de conhecimento**
+**Formação**
 
 - [Gestão de Riscos Corporativos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 - [Gestão de controles Interno](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Controles-Internos) <br>
 - [Implantação de controles Internos](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Controle-Interno--Implanta%C3%A7%C3%A3o) <br>
 - [Impantação SOX](https://github.com/Wanderson304/Gest-o-Financeira/wiki/5.1-%E2%80%90-SOX) <br>
 - [Auditoria](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
+
+**Obs:** [[ISO 31000-2018]] <br>
+**Obs:** [[Foco em COSO]] <br>
+**Obs:** [[SOX]] <br>
+
+[MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) <br>
+
+**Obs:** [[Dominar ISO 31000:2018]]
+
+[MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
+[MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
+[MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
+
+**Obs:** [[Dominar COSO]]
+
+[Pós em Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/empresarial/curso/compliance-e-gestao-de-riscos) - [[Comprando essa a de baixo á gratuíta]]<br>
+[Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE)  <br>
+[MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
+
+[MBA em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
+[Pós em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
+
+**CERTIFICAÇÕES**
+
+[ISO 31000:2018](https://iso31000.net/certificacao/) | Para Você <br>
+[CIA (Certified Internal Auditor)](https://iiabrasil.org.br/certificacoesequalificacoes/cia) | Para Você <br>
+
+[SOX](https://www.linkedin.com/pulse/certifica%C3%A7%C3%A3o-sox-e-sua-import%C3%A2ncia-para-empresas-de-capital-aberto-pxkpf/) | Para Empresa <br>
+[COSO](https://docnix.com.br/normas/coso/#:~:text=Certificado%20COSO%20de%20ERM,que%20fornecem%20supervis%C3%A3o%20de%20ERM.) | Para Empresa <br>
+
+**Outros**
+
+[Empresa de auditpria](https://www.protiviti.com.br/servicos/auditoria-interna/?utm_source=google&utm_medium=cpc&utm_campaign=protiviti-iafa&utm_id=pesquisa&utm_term=sox&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YOJ-VuMGe_Q4zF39bmymf6fcHnjrqF6pvxCbi7vWNGo8N-uOXim3TRoCOowQAvD_BwE) <br>
+[Curso AUDITORIA E CONTROLES INTERNOS](https://www.posanhanguera.com.br/auditoria-e-controles-internos-anhanguera-extensao/p) <br>
+[Varias pós graduações TOP]](https://www.fbtedu.com.br/) <br>
+
+
+
