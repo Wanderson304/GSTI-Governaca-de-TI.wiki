@@ -2,7 +2,7 @@
 **Sites e Blogs**
 
 [EADBOX](https://crossover.eadbox.com/courses) - [[cURSOS DE CONTROLES INTERNOS E rISCOS]] <BR>
-[iso31000](https://iso31000.net/coso2013-iso31000/) [[Vários recursos para iso31000]]<br>
+[iso31000](https://iso31000.net/coso2013-iso31000/) - [[Vários recursos para iso31000]]<br>
 [brasiliano](https://www.brasiliano.com.br/) - [[TOP]] <br>
 [Instituto de Auditores Internos](https://iiabrasil.org.br//) <br>
 
