@@ -19,8 +19,8 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 **Formação**
 
-**Obs:** [[Foco em COSO]] <br>
 **Obs:** [[ISO 31000-2018]] <br>
+**Obs:** [[Foco em COSO]] <br>
 **Obs:** [[SOX]] <br>
 
 [MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) <br>
