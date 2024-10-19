@@ -19,18 +19,19 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 **Formação**
 
-**Obs:** [[se tornar especialista SOX]]
-**Obs:** [[se tornar especialista SOX]]
+**Obs:** [[Foco em COSO]] <br>
+**Obs:** [[ISO 31000:2018]] <br>
+**Obs:** [[SOX]] <br>
 
 [MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) <br>
 
-**Obs:** [[Dominar COSO]]
+**Obs:** [[Dominar ISO 31000:2018]]
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) <br>
 [MBA em Planejamento Financeiro - SharkPRO](https://faculdadefocus.com.br/curso/planejamento_financeiro_sharkpro) <br>
 [MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
 
-**Obs:** [[Dominar ISO 31000:2018]]
+**Obs:** [[Dominar COSO]]
 
 [Pós em Compliance e Gestão de Riscos](https://institutolibano.com.br/pos-graduacao/empresarial/curso/compliance-e-gestao-de-riscos) - [[Comprando essa a de baixo á gratuíta]]<br>
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE)  <br>
@@ -46,7 +47,6 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 [SOX](https://www.linkedin.com/pulse/certifica%C3%A7%C3%A3o-sox-e-sua-import%C3%A2ncia-para-empresas-de-capital-aberto-pxkpf/) | Para Empresa <br>
 [COSO](https://docnix.com.br/normas/coso/#:~:text=Certificado%20COSO%20de%20ERM,que%20fornecem%20supervis%C3%A3o%20de%20ERM.) | Para Empresa <br>
-[ISO 31000](https://www.bsigroup.com/pt-BR/ISO-31000-Gestao-de-Risco/#:~:text=A%20ISO%2031000%20%C3%A9%20a,an%C3%A1lises%20e%20avalia%C3%A7%C3%B5es%20de%20riscos.) Para Empresa <br>
 
 **Outros**
 
