@@ -15,5 +15,6 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 
 5.1 - [Formação de Auditores Internos – Módulo I](https://www.udemy.com/course/formacaoauditores-i/?couponCode=2021PM25) <br>
 5.2 - [Formação de Auditores Internos - Modulo II](https://www.udemy.com/course/formacao-de-auditores-modulo-ii/?couponCode=2021PM25) <br>
+5.3 - [Auditoria Interna e Governança Corporativa](https://www.produtividademaxima.com/curso-auditoria-interna-e-governanca/) <br>
 
 
