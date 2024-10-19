@@ -27,3 +27,4 @@ Associado a [Controles-Internos](https://github.com/Wanderson304/GSTI-Governaca-
 **Séries**
 
 [Semana Internacional de Controle Interno](https://www.youtube.com/watch?v=nt5DK0XZFZo&list=PLNwfT7om1gHPLaKih3TvIyFYLJXlSTNnd&index=1) <br>
+[Série Riscos](https://www.youtube.com/watch?v=oKg3yamr8DE&list=PLow3CVP6DmYCAoQcgadpPgaat49tWg9Eg) <br>
