@@ -52,6 +52,6 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 
 [Empresa de auditpria](https://www.protiviti.com.br/servicos/auditoria-interna/?utm_source=google&utm_medium=cpc&utm_campaign=protiviti-iafa&utm_id=pesquisa&utm_term=sox&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YOJ-VuMGe_Q4zF39bmymf6fcHnjrqF6pvxCbi7vWNGo8N-uOXim3TRoCOowQAvD_BwE) <br>
 [Curso AUDITORIA E CONTROLES INTERNOS](https://www.posanhanguera.com.br/auditoria-e-controles-internos-anhanguera-extensao/p) <br>
-
+[Varias pós graduações TOP]](https://www.fbtedu.com.br/) <br>
 
 
