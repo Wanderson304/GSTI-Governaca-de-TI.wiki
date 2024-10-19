@@ -15,6 +15,9 @@ Associado a [Controles-Internos](https://github.com/Wanderson304/GSTI-Governaca-
 [Curso Controle Interno II](https://www.youtube.com/watch?v=baBUIse3r1w) <br>
 [Plano Anual de Controle Interno](https://www.youtube.com/watch?v=GejN5v5oi1c) <br>
 
+[Prática em Controle Interno - 1º dia](https://www.youtube.com/watch?v=lbsLdLxzaHY) <br>
+[Prática em Controle Interno - 2º dia](https://www.youtube.com/watch?v=59tHlApE-GM) <br>
+
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 1 ](https://www.youtube.com/watch?v=x2n7B-b4wxA&t=1980s) <br>
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 2 ](https://www.youtube.com/watch?v=x-C4467cBSM) <br>
 [Módulo 8 - Gestão de Riscos, Controles Internos e Compliance Público - aula 3](https://www.youtube.com/watch?v=9Eb9sIi-hDI) <br>
