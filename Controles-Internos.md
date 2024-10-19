@@ -19,3 +19,7 @@ Associado a [Controles-Internos](https://github.com/Wanderson304/GSTI-Governaca-
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 2 ](https://www.youtube.com/watch?v=x-C4467cBSM) <br>
 [Módulo 8 - Gestão de Riscos, Controles Internos e Compliance Público - aula 3](https://www.youtube.com/watch?v=9Eb9sIi-hDI) <br>
 [Gestão integrada de controles internos (curso completo)](https://www.udemy.com/course/gestao-integrada-de-controles-internos-curso-completo/?couponCode=2021PM25) <br>
+
+**Séries**
+
+[Semana Internacional de Controle Interno](https://www.youtube.com/watch?v=nt5DK0XZFZo&list=PLNwfT7om1gHPLaKih3TvIyFYLJXlSTNnd&index=1) <br>
