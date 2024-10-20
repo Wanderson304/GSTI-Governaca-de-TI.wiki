@@ -34,6 +34,11 @@
 [SOX](https://www.linkedin.com/pulse/certifica%C3%A7%C3%A3o-sox-e-sua-import%C3%A2ncia-para-empresas-de-capital-aberto-pxkpf/) | Para Empresa <br>
 [COSO](https://docnix.com.br/normas/coso/#:~:text=Certificado%20COSO%20de%20ERM,que%20fornecem%20supervis%C3%A3o%20de%20ERM.) | Para Empresa <br>
 
+
+**Livros**
+
+[MANUAL DE GESTÃO DE RISCOS, CONTROLES INTERNOSE INTEGRIDADE]() <br>
+
 **Outros**
 
 [Empresa de auditoria](https://www.protiviti.com.br/servicos/auditoria-interna/?utm_source=google&utm_medium=cpc&utm_campaign=protiviti-iafa&utm_id=pesquisa&utm_term=sox&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YOJ-VuMGe_Q4zF39bmymf6fcHnjrqF6pvxCbi7vWNGo8N-uOXim3TRoCOowQAvD_BwE) <br>
