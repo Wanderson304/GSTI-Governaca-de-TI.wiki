@@ -38,6 +38,10 @@
 **Livros**
 
 [MANUAL DE GESTÃO DE RISCOS, CONTROLES INTERNOSE INTEGRIDADE]() <br>
+[COSO I - Controle Interno - Estrutura Integrada]() <br>
+[COSO II- Gerenciamento de Riscos Corporativos - Estrutura Integrada]() <br> 
+
+Veja sua biblioteca de livros <br>
 
 **Outros**
 
