@@ -20,5 +20,5 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 
 **Outros**
 
-[3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tóp]]<br>
+[3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tops e gratuítos]]<br>
 
