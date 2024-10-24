@@ -5,7 +5,11 @@
 
 Associado a [Gestão de Risco da Informação](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Risco-da-Informa%C3%A7%C3%A3o) <br>
 Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
-[3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tóp]]<br>
+
+01 - [Formação de Auditores Internos – Módulo I](https://www.udemy.com/course/formacaoauditores-i/?couponCode=2021PM25) <br>
+02 - [Formação de Auditores Internos - Modulo II](https://www.udemy.com/course/formacao-de-auditores-modulo-ii/?couponCode=2021PM25) <br>
+03 - [Auditoria Interna e Governança Corporativa](https://www.produtividademaxima.com/curso-auditoria-interna-e-governanca/) <br>
+04 - [Elaboração de Relatórios de Auditoria de Impacto](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) <br>
 
 **Artigos**
 
@@ -14,8 +18,7 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 3 - [Auditoria de TI: tudo o que você precisa saber sobre o assunto!](https://gaea.com.br/auditoria-de-ti-tudo-o-que-voce-precisa-saber-sobre-o-assunto/#:~:text=Portanto%2C%20uma%20auditoria%20de%20TI,assim%20como%20dos%20softwares%20desenvolvidos.)<br>
 4 - [Auditoria de TI: entenda quais são as principais e seus objetivos](https://www.sunsoftware.com.br/auditoria-de-ti/)<br>
 
-5.1 - [Formação de Auditores Internos – Módulo I](https://www.udemy.com/course/formacaoauditores-i/?couponCode=2021PM25) <br>
-5.2 - [Formação de Auditores Internos - Modulo II](https://www.udemy.com/course/formacao-de-auditores-modulo-ii/?couponCode=2021PM25) <br>
-5.3 - [Auditoria Interna e Governança Corporativa](https://www.produtividademaxima.com/curso-auditoria-interna-e-governanca/) <br>
+**Outros**
 
+[3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tóp]]<br>
 
