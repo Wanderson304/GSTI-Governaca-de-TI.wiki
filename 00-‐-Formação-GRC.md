@@ -28,7 +28,7 @@
 
 **CERTIFICAÇÕES**
 
-[ISO 31000:2018](https://iso31000.net/certificacao/) | Para Você <br>
+[ISO 31000:2018](https://iso31000.net/certificacao/) | Para Você | [Preparatório](https://www.qsp.org.br/)<br>
 [CIA (Certified Internal Auditor)](https://iiabrasil.org.br/certificacoesequalificacoes/cia) | Para Você <br>
 
 [SOX](https://www.linkedin.com/pulse/certifica%C3%A7%C3%A3o-sox-e-sua-import%C3%A2ncia-para-empresas-de-capital-aberto-pxkpf/) | Para Empresa <br>
