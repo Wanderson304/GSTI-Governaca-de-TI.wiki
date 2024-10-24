@@ -5,6 +5,7 @@
 
 Associado a [Gestão de Risco da Informação](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Risco-da-Informa%C3%A7%C3%A3o) <br>
 Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+[3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tóp]]<br>
 
 **Artigos**
 
