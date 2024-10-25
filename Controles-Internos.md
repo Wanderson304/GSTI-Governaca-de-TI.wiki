@@ -24,6 +24,11 @@ Associado a [Controles-Internos](https://github.com/Wanderson304/GSTI-Governaca-
 [Gestão integrada de controles internos (curso completo)](https://www.udemy.com/course/gestao-integrada-de-controles-internos-curso-completo/?couponCode=2021PM25) <br>
 [Webinar Gestão de Riscos Corporativos e os Controles Internos](https://www.youtube.com/watch?v=XkA3PBdZscY) <br>
 
+**Livros**
+
+[[COSO I - Controle Interno - Estrutura Integrada]] - Estar no Sharepoint <br>
+
+
 **Séries**
 
 [Semana Internacional de Controle Interno](https://www.youtube.com/watch?v=nt5DK0XZFZo&list=PLNwfT7om1gHPLaKih3TvIyFYLJXlSTNnd&index=1) <br>
