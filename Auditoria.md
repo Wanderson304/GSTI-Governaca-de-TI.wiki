@@ -18,6 +18,10 @@ Associado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Ri
 3 - [Auditoria de TI: tudo o que você precisa saber sobre o assunto!](https://gaea.com.br/auditoria-de-ti-tudo-o-que-voce-precisa-saber-sobre-o-assunto/#:~:text=Portanto%2C%20uma%20auditoria%20de%20TI,assim%20como%20dos%20softwares%20desenvolvidos.)<br>
 4 - [Auditoria de TI: entenda quais são as principais e seus objetivos](https://www.sunsoftware.com.br/auditoria-de-ti/)<br>
 
+**Livros***
+
+[MANUAL-DE-AUDITORIA-AUDIN-MPU-LEIAUTE-ATUALIZADO]() Estar no SharePoint<br>
+
 **Outros**
 
 [3rcapacita](https://3rcapacita.com.br/curso/elaboracao-de-relatorios-de-auditoria-de-impacto) - [[Vários cursos Tops e gratuítos]]<br>
