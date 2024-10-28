@@ -52,5 +52,4 @@ Veja sua biblioteca de livros <br>
 [Curso AUDITORIA E CONTROLES INTERNOS](https://www.posanhanguera.com.br/auditoria-e-controles-internos-anhanguera-extensao/p) <br>
 [Fbtedu](https://www.fbtedu.com.br/) - [[Varias pós graduações TOP]] <br>
 
-
-
+[[FOCAR EM CONCURSO PUBLICO CARGO: CONTROLES INTERNOS]] <br>
