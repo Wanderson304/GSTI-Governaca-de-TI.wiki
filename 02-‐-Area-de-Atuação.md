@@ -6,4 +6,4 @@
 - Analista de Controles Internos e Compliance <br>
 - Analista GRC <br>
 - Analista de Riscos Corporativos <br>
-- Concurso Público <br>
+- Analista de Riscos Finaceiros <br>
