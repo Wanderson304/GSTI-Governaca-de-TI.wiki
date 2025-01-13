@@ -21,7 +21,7 @@
 [MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
 
 [Pós em Continuidade de Negocio](????) <br>
-[Pós em Gestão de crise](????) <br>
+[Pós em Gestão de crise](https://estacio.br/cursos/pos-graduacao/prevencao-e-gerenciamento-de-crises?srsltid=AfmBOopIE17W5zzx5EF00EwjJV1zpcylJ2JmGGpx_wlhlIHF1vNtVKM1) <br>
 
 **Obs:** [[Dominar ISO 31000:2018]]
 
