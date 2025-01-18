@@ -12,11 +12,10 @@
 **Obs:** [[SOX]] <br>
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
-[MBA em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos)
+[MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) <br>
 
 **Obs:** [[Dominar COSO]]
 
-[MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) - ...<br>
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
 [MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
 
