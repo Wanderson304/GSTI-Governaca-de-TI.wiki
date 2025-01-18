@@ -12,7 +12,7 @@
 **Obs:** [[SOX]] <br>
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
-[Mba em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos)
+[MBA em Gestão de Custos e Formação de Preços](https://uniube.br/curso/ead/pos-graduacao/mba-em-gestao-de-custos-e-formacao-de-precos)
 
 **Obs:** [[Dominar COSO]]
 
