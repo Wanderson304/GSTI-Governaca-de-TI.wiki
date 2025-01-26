@@ -8,11 +8,11 @@ Associado a [Gestão Financeira](https://github.com/Wanderson304/Gest-o-Financei
 0 - [Governança de TI](https://www.youtube.com/playlist?list=PLKlt_P6AJEI6MlrKgeEHMq9abQP95d4Y-) <br>
 [Anotações das aulas](https://home.microsoftpersonalcontent.com/:fl:/g/contentstorage/CSP_0342c438-275c-4789-b796-4e713525118f/IQLEjFJHvDMYQpGFIvGjzNgzAQ2_oofA4qaggUlqWQzRO8A?e=7op3jb&nav=cz0lMkZjb250ZW50c3RvcmFnZSUyRkNTUF8wMzQyYzQzOC0yNzVjLTQ3ODktYjc5Ni00ZTcxMzUyNTExOGYmZD1iJTIxT01SQ0Exd25pVWUzbGs1eE5TVVJqeDJMM1hhRjdzTkNweWktVDFWSG82TnpHaTh6a0FiNlFyOXluMWt0U3BGYiZmPTAxR0RUQjI0NkVSUkpFUFBCVERCQkpEQkpDNkdSNFpXQlQmYz0lMkYmYT1Mb29wQXBwJnA9JTQwZmx1aWR4JTJGbG9vcC1wYWdlLWNvbnRhaW5lciZ4PSU3QiUyMnclMjIlM0ElMjJUMFJUVUh4b2IyMWxMbTFwWTNKdmMyOW1kSEJsY25OdmJtRnNZMjl1ZEdWdWRDNWpiMjE4WWlGUFRWSkRRVEYzYm1sVlpUTnNhelY0VGxOVlVtcDRNa3d6V0dGR04zTk9RM0I1YVMxVU1WWklielpPZWtkcE9IcHJRV0kyVVhJNWVXNHhhM1JUY0VaaWZEQXhSMFJVUWpJME5WbzFVMUZLTXpZelYxazFRVW8zVEVoWk5VeFZSVGRaTkZRJTNEJTIyJTJDJTIyaSUyMiUzQSUyMjJjODY5MmM5LTcwMjEtNGRhOS1hMTkyLWY5M2I1ZWUyZWViMyUyMiU3RA%3D%3D) <br>
 
-1 - [GovStorming: Implantando Governança de TI](https://www.udemy.com/course/governanca-de-ti/)<br>
-
+1.1 [ Formação em Governança de TI](https://lucasdartora.com.br/governancaesegurancadainformacao?fbclid=IwY2xjawIDb_hleHRuA2FlbQEwAGFkaWQBqxYZh7YVJQEd0ib_rjAVKBRSzjFlxSr6rEIL7QtueFMgBR6Y3Lt56uflAGPz0aIm2gOK_aem_Ltu8mcyi-YIjPMdpvHjD4g) <br>
 [Anotações das aulas]() <br>
 
-2 - [Formação em Governança de TI](https://lucasdartora.com.br/governancaesegurancadainformacao/?utm_campaign=Trafego-Direto-GSI&utm_source=%5BTD-PAGO%5D-facebookads-Facebook_Mobile_Feed&utm_medium=%5BGSI%5D%5BVENDA%5D+%5BPERP%C3%89TUO%5D+%5BABO%5D%2302+Campanha&utm_content=%5BGSI%5D%5BVENDA%5D+%5BPERP%C3%89TUO%5D+%5BABO%5D%2302+Conjunto+de+an%C3%BAncios&utm_term=ID002+-+Curso+Completo&campaign-id=120203745859230018&adset-id=120203745859240018&ad-id=120203745859460018&fbclid=IwAR3qSSq-sQf5wK0HKViWhAL8zGWF4I5q74_EZuwaIKMmS_8ENFBecEVlxC8_aem_AePdiopOLd4XNk_4bLB-f-J6QlGFj_Ucdh3NHazIBcnPzNOdBV_4KALHgVdJQPT_KyTdSqwL722HNGvE0LnTHCVf) <br>
-
+1.2 - [GovStorming: Implantando Governança de TI](https://www.udemy.com/course/governanca-de-ti/)<br>
 [Anotações das aulas]() <br>
+
+
 
