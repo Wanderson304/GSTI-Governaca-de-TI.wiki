@@ -14,16 +14,17 @@
 [MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) - ... <br>
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
 
+
 **Obs:** [[Dominar COSO]]
 
 [MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
-
 
 **Obs:** [[Dominar ISO 31000:2018]]
 
 [Pós em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
 [Pós em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
 
+[Pós em Controladoria e Finanças Públicas](https://pos.grancursosonline.com.br/curso/controladoria-financas-publicas?__hstc=60557234.32162da19d26e5d81592c02f43aebb75.1674518400520.1674518400521.1674518400522.1&__hssc=60557234.1.1674518400523&__hsfp=898865667&utm_id=12734112658&utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=P%C3%B3s+%7C+Pesquisa+%7C+dsa-pos+%7C+Considera%C3%A7%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=12734112658&hsa_grp=123188324775&hsa_ad=727678619260&hsa_src=g&hsa_tgt=dsa-1344104427096&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiA19e8BhCVARIsALpFMgHd3etiJ8GAXsBeAc5AnNIUkLfonQVCoHYKKVTreTbU7ThxeUoY1IwaAoDwEALw_wcB) <br>
 [Pós em Contabilidade e Auditoria Governamental](https://encurtador.com.br/sB7hw) <br>
 [Pós em Direito Tributário](https://faculdadefocus.com.br/curso/pos-graduacao-em-direito-tributario-cenes?gad_source=1&gclid=CjwKCAjwyfe4BhAWEiwAkIL8sPwQVHrjTc617AcSvDU7rdkAVjoouFZkcAQbRkcT4rBVQ8dZpEewQxoCmYIQAvD_BwE) <br> 
 
