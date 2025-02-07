@@ -11,6 +11,12 @@
 **Obs:** [[Foco em COSO]] <br>
 **Obs:** [[SOX]] <br>
 
+[MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
+[Pós em Gestão de Custos no Cenário Empresarial](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/gestao-de-custos-no-cenario-empresarial-600-horas?gad_source=1&gclid=Cj0KCQiAwOe8BhCCARIsAGKeD55RB43jR93CiasLZmas9rMvZkmEye2fhULjq4Tpn0CuF5doVf6rsNoaAoIKEALw_wcB) <br>
+
+[MBA em Contabilidade Empresarial](https://posdigital.ung.br/nossos-cursos/mba-em-contabilidade-empresarial/499/32/digital) <br>
+[MBA em Controladoria e Finanças](https://faculdadefocus.com.br/curso/mba-em-controladoria-e-financas) <br>
+
 [MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) - ... <br>
 [Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
 [Pós em Controladoria e Finanças Públicas](https://pos.grancursosonline.com.br/curso/controladoria-financas-publicas?__hstc=60557234.32162da19d26e5d81592c02f43aebb75.1674518400520.1674518400521.1674518400522.1&__hssc=60557234.1.1674518400523&__hsfp=898865667&utm_id=12734112658&utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=P%C3%B3s+%7C+Pesquisa+%7C+dsa-pos+%7C+Considera%C3%A7%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=12734112658&hsa_grp=123188324775&hsa_ad=727678619260&hsa_src=g&hsa_tgt=dsa-1344104427096&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiA19e8BhCVARIsALpFMgHd3etiJ8GAXsBeAc5AnNIUkLfonQVCoHYKKVTreTbU7ThxeUoY1IwaAoDwEALw_wcB) <br>
