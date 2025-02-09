@@ -13,7 +13,7 @@
 **Obs:** [[SOX]] <br>
 
 [MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) - ... <br>
-[Pós em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
+[MBA em Governança Corporativa, Controle Interno e Compliance](https://institutolibano.com.br/pos-graduacao/empresarial/curso/governanca-corporativa-controle-interno-e-compliance?utm_source=google-ads&utm_medium=rede-de-pesquisa&utm_campaign=campanha-04-pos-graduacao-cursos-gestao-02&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YGsJEJLOwOCrV-TuoLtMN5P1XHhgr4djosKgOUC-OaqMoawxHRaUYBoCRMwQAvD_BwE) <br>
 
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
 [Pós em Contabilidade e Finanças Empresariais](https://uniube.br/curso/ead/pos-graduacao/mba-em-contabilidade-e-financas-empresariais) <br>
@@ -23,6 +23,8 @@
 
 [Pós em Auditoria](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/auditoria-600-horas) <br>
 [MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
+
+[Mba em Contabilidade Aplicada Ao Setor Público](https://uniube.br/curso/ead/pos-graduacao/mba-em-contabilidade-aplicada-ao-setor-publico) <br>
 [Pós em Contabilidade e Auditoria Governamental](https://pos.grancursosonline.com.br/curso/contabilidade-e-auditoria-governamental?__hstc=60557234.32162da19d26e5d81592c02f43aebb75.1674518400553.1674518400554.1674518400555.1&__hssc=60557234.1.1674518400556&__hsfp=898865667&utm_id=12734112658&utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=P%C3%B3s+%7C+Pesquisa+%7C+dsa-pos+%7C+Considera%C3%A7%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=12734112658&hsa_grp=123188324775&hsa_ad=727678619260&hsa_src=g&hsa_tgt=dsa-1344104427096&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiA19e8BhCVARIsALpFMgFEjEXIlUQxN5iFYECdz9eCwOCH-9PSWIu6ZZm5yW54TtPwVygrRZ4aArGbEALw_wcB) <br>
 
 **Obs:** [[Dominar ISO 31000:2018]]
