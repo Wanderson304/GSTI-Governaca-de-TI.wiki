@@ -6,6 +6,7 @@
 - [Impantação SOX](https://github.com/Wanderson304/Gest-o-Financeira/wiki/5.1-%E2%80%90-SOX) <br>
 - [Auditoria](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
 - [Gestão e Mapeamento de Processos](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/1.0-Mapeamento-de-processos-de-TI) <br>
+- [Concurso](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki) <br>
 
 **Obs:** [[ISO 31000-2018]] <br>
 **Obs:** [[Foco em COSO]] <br>
