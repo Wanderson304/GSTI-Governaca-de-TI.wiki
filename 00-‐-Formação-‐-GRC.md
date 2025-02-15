@@ -35,7 +35,7 @@
 
 [Pós em Direito Tributário](https://faculdadefocus.com.br/curso/pos-graduacao-em-direito-tributario-cenes?gad_source=1&gclid=CjwKCAjwyfe4BhAWEiwAkIL8sPwQVHrjTc617AcSvDU7rdkAVjoouFZkcAQbRkcT4rBVQ8dZpEewQxoCmYIQAvD_BwE) <br> 
 [Pós em Reforma Tributária e Prática Fiscal](https://pos.contabilidadefacilitada.com/rt/conteudo-programatico/) <br> 
-[Pós em Gestão Fiscal e Tributária](https://pos.grancursosonline.com.br/curso/gestao-fiscal-tributaria) <br>
+[Pós em Gestão Fiscal e Tributária](https://faculdadefocus.com.br/curso/mba-em-gestao-fiscal-e-tributaria-cenes#:~:text=Sobre%20o%20MBA%20em%20Gest%C3%A3o%20Fiscal%20e%20Tribut%C3%A1ria&text=Este%20MBA%20%C3%A9%20a%20escolha,seus%20pap%C3%A9is%20atuais%20e%20futuros.) <br>
 
 **CERTIFICAÇÕES**
 
