@@ -17,6 +17,7 @@ Associado a [Controles-Internos](https://github.com/Wanderson304/GSTI-Governaca-
 
 [Prática em Controle Interno - 1º dia](https://www.youtube.com/watch?v=lbsLdLxzaHY) <br>
 [Prática em Controle Interno - 2º dia](https://www.youtube.com/watch?v=59tHlApE-GM) <br>
+[SISTEMA DE CONTROLE INTERNO MUNICIPAL](https://www.udemy.com/course/sistema-de-controle-interno-municipal/?srsltid=AfmBOoryr-HEzs3-e-MH3JUmxkNokwsVfsiPvpQtx8j4THQzkGm-tYJ5&couponCode=25BBPMXACCAGE1) <br>
 
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 1 ](https://www.youtube.com/watch?v=x2n7B-b4wxA&t=1980s) <br>
 [Gestão de Riscos, Controles Internos e Compliance Público - aula 2 ](https://www.youtube.com/watch?v=x-C4467cBSM) <br>
