@@ -13,8 +13,6 @@
 **Obs:** [[Foco em COSO]] <br>
 **Obs:** [[SOX]] <br>
 
-[MBA em Gestão de Riscos Corporativos](https://www.educamaisead.com.br/curso/mba-em-gestao-de-riscos-corporativos/390) - ... <br>
-[MBA Auditoria e controles internos](https://www.esamc.br/mba-online/mba-auditoria-e-controles-internos/) <br>
 [MBA em Finanças Corporativas e Mercado Financeiro](https://faculdadefocus.com.br/curso/mba-em-financas-corporativas-e-mercado-financeiro) - ... <br>
 
 **Obs:** [[Dominar COSO]]
