@@ -20,8 +20,8 @@
 
 [[Procurar vaga de Analista Fiscal Junior]] <br>
 
-[Pós em Direito Tributário](https://faculdadefocus.com.br/curso/pos-graduacao-em-direito-tributario-cenes?gad_source=1&gclid=CjwKCAjwyfe4BhAWEiwAkIL8sPwQVHrjTc617AcSvDU7rdkAVjoouFZkcAQbRkcT4rBVQ8dZpEewQxoCmYIQAvD_BwE) <br> 
 [Pós em Reforma Tributária e Prática Fiscal](https://pos.contabilidadefacilitada.com/rt/conteudo-programatico/) <br> 
+[Pós em Direito Tributário](https://faculdadefocus.com.br/curso/pos-graduacao-em-direito-tributario-cenes?gad_source=1&gclid=CjwKCAjwyfe4BhAWEiwAkIL8sPwQVHrjTc617AcSvDU7rdkAVjoouFZkcAQbRkcT4rBVQ8dZpEewQxoCmYIQAvD_BwE) <br> 
 
 **Obs:** [[Dominar ISO 31000:2018]]
 
