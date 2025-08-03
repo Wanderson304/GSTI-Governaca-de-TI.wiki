@@ -27,11 +27,6 @@
 **Obs:** [[Dominar ISO 31000:2018]]
 
 [Pós em Auditoria](https://www.estudesemfronteiras.com/pos-graduacao-ead/ciencias-contabeis/auditoria-600-horas) <br>
-[MBA em Auditoria Interna e Compliance](https://posead.sobresp.edu.br/mba-em-auditoria-interna-e-compliance/) <br>
-
-[Mba em Contabilidade Aplicada Ao Setor Público](https://uniube.br/curso/ead/pos-graduacao/mba-em-contabilidade-aplicada-ao-setor-publico) <br>
-[Pós em Contabilidade e Auditoria Governamental](https://pos.grancursosonline.com.br/curso/contabilidade-e-auditoria-governamental?__hstc=60557234.32162da19d26e5d81592c02f43aebb75.1674518400553.1674518400554.1674518400555.1&__hssc=60557234.1.1674518400556&__hsfp=898865667&utm_id=12734112658&utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=P%C3%B3s+%7C+Pesquisa+%7C+dsa-pos+%7C+Considera%C3%A7%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=12734112658&hsa_grp=123188324775&hsa_ad=727678619260&hsa_src=g&hsa_tgt=dsa-1344104427096&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiA19e8BhCVARIsALpFMgFEjEXIlUQxN5iFYECdz9eCwOCH-9PSWIu6ZZm5yW54TtPwVygrRZ4aArGbEALw_wcB) <br>
-
 [Pós em Auditoria Contábil](https://faculdadefocus.com.br/curso/mba-em-auditoria-contabil) <br>
 [Pós em Perícia Contábil](https://pos.grancursosonline.com.br/curso/pericia-contabil) <br>
 [Pós em Auditoria Fiscal](https://pos.grancursosonline.com.br/curso/auditoria-fiscal?utm_id=20253984379&device=c&gclid=Cj0KCQjwyL24BhCtARIsALo0fSD8XA3F9JaoyT1Z0GBRfQkTLbkTUtWnhftZGbLIJKRo8dZK2bvXVqcaAlo7EALw_wcB&source_campaign=&utm_source=google&utm_medium=cpc&utm_term=&utm_content=&utm_campaign=P%C3%B3s+%7C+PMAX+%7C+pos-graduacao+%7C+Convers%C3%A3o+%7C+Compra&hsa_acc=5842677193&hsa_cam=20253984379&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1) <br>
